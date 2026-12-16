@@ -1,176 +1,185 @@
 {
   "date": "2026-12-16",
-  "total_results": 159,
+  "total_results": 162,
   "results": [
     {
-      "title": "Chemical Lithography: Selective Glyoxal Caging of mRNAs to Control Gene Expression.",
-      "abstract": "Achieving predictable, tunable, and temporal control over mRNA function would grant direct regulation of gene expression, facilitating the development of new therapeutics and biotechnologies. Although several approaches for stimuli-responsive control of nucleic acids have been explored, most are limited to short oligonucleotides, lack a timed-release mechanism, or both. We envisioned a complementa",
-      "authors": "Rothchild Alexis E, Purohit Devanshi C, Heemstra Jennifer M",
-      "journal": "ACS chemical biology",
+      "title": "METTL3-associated m",
+      "abstract": "Diabetic vascular calcification involves endothelial-to-mesenchymal transition (EndMT) and osteogenic differentiation; however, the underlying regulatory mechanisms remain poorly defined. This study aims to investigate the role of the RNA methyltransferase METTL3 in mediating m",
+      "authors": "Sammad Abdul, Qin Jin-Feng, Meng Duan",
+      "journal": "Epigenetics",
       "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43191699/",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43197000/",
       "source": "PubMed"
     },
     {
-      "title": "The m6A/IGF2BP2/HMGA1 Axis Promotes Proliferation and Metabolic Adaptation to Enhance Recombinant Protein Production in Chinese Hamster Ovary Cells.",
-      "abstract": "Chinese hamster ovary (CHO) cells are the primary hosts for therapeutic protein production; however, improving their productivity remains challenging. Epigenetic regulation, particularly RNA N6-methyladenosine (m6A) modification, offers a promising strategy. Here, we show that the m6A reader insulin-like growth factor 2 mRNA-binding protein 2 (IGF2BP2) positively regulates recombinant protein prod",
-      "authors": "Cui Zhao-Ming, Lu Jiang-Tao, Xu Yuan-Ye",
-      "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+      "title": "Sulforaphane Mitigates Vascular Calcification in Experimental Chronic Kidney Disease: Associations with Nrf2 and NLRP3 Expression.",
+      "abstract": "Vascular calcification is a major complication of chronic kidney disease (CKD) and is associated with oxidative stress, inflammation, and osteogenic remodeling of the arterial wall. This study evaluated whether oral sulforaphane (SFN) attenuates aortic calcification and renal injury during adenine exposure. Thirty-two male Wistar rats were randomized into four groups: vehicle control, adenine plus",
+      "authors": "Ashmawy Ahmed I, Hewedy Wafaa A, Ghareeb Doaa A",
+      "journal": "Journal of cardiovascular pharmacology",
       "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43191671/",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196669/",
       "source": "PubMed"
     },
     {
-      "title": "SMART single-molecule display platform for evolution of protein-modifying enzymes: proof-of-concept.",
-      "abstract": "We previously developed SMART (single-molecule assay on ribonucleic acid by translated product), an ",
-      "authors": "Unsunnidhal Lalu, Yagiuchi Yugo, Luisia Edeline",
-      "journal": "Chemical communications (Cambridge, England)",
+      "title": "Topological closure drives structural stabilization and fast cooperative dynamics in crowded circular polysomes.",
+      "abstract": "In linear polysomes, excluded-volume interactions among ribosomes can induce dimensional reduction of mRNA. Yet linear architectures allow steric stress to relax at open ends-limiting how strongly crowding can remodel the mRNA's structure and dynamics. Using coarse-grained molecular-dynamics simulations, we compare circular and linear polysomes over a range of ribosome densities. Circular closure ",
+      "authors": "Kobayashi Hideki, Guzman Horacio V",
+      "journal": "The Journal of chemical physics",
       "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43191656/",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196550/",
       "source": "PubMed"
     },
     {
-      "title": "The PVN-to-MeA Oxytocinergic Pathway Encodes Social Relationship-Dependent Consolation Behavior in Mandarin Voles.",
-      "abstract": "Consolation behavior is defined as an increase in affiliative contact toward a distressed individual and is associated with the physical and emotional well-being of social species. Allogrooming a distressed individual represents a primary form of consolation behavior and is considered as a complex type of empathy. However, the neural mechanisms underlying allogrooming remain poorly understood. In ",
-      "authors": "Zhang Lizi, Guo Xing, Huang Caihong",
-      "journal": "Neuroendocrinology",
+      "title": "Natural Compounds Mitigate Arsenic and Chromium-Induced Testicular Toxicity in the Swiss Albino Mice via NRF2/HO-1/NQO1 Mediated Antioxidant Defence System.",
+      "abstract": "Environmental exposure to heavy metals such as arsenic (As) and chromium (Cr) has been strongly linked to reproductive toxicity, primarily through the stimulation of oxidative stress (OS) and disruption of cellular defence pathways. This comprehensive study takes a unique approach by investigating the ameliorative potential of coenzyme Q10 (CoQ10), biochanin-A (BCA), and phloretin (PHL) against co",
+      "authors": "Parmar Dharati, Tripathi Swapnil, Shukla Aakash",
+      "journal": "Journal of biochemical and molecular toxicology",
       "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43191534/",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196479/",
       "source": "PubMed"
     },
     {
-      "title": "Multi-Omics Analyses Identify Ceramide-Associated MAG Downregulation in Oligodendrocyte Dysfunction in Alzheimer's Disease.",
-      "abstract": "Alzheimer's disease (AD) is accompanied by widespread lipid metabolic disturbances, but the cell-type-specific involvement of ceramides and their associated molecular targets remains unclear. This study aimed to characterize ceramide-associated abnormalities across brain cell populations and identify potential cellular and molecular targets involved in AD. We integrated bulk brain transcriptomic, ",
-      "authors": "Yang Yao, Chen Zhibo, Lin Xiaoou",
-      "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+      "title": "The structure of Egalitarian in complex with the ",
+      "abstract": "Asymmetric localization of mRNAs is a prevalent mechanism for spatial control of protein function and typically involves active transport by cytoskeletal motors. The mechanisms of recognition of localizing mRNAs by motor complexes are poorly understood. Egalitarian is an adaptor protein that binds localization signals in specific RNAs in ",
+      "authors": "Hong Zebin, Jin Li, Muehle Jonas",
+      "journal": "eLife",
       "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43191400/",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196476/",
       "source": "PubMed"
     },
     {
-      "title": "Co-Translational Targeting and Import at the Mitochondrial Surface: Evidence, Mechanisms, and a Three-Class Model.",
-      "abstract": "For decades, the textbook view held that nuclear-encoded mitochondrial proteins are imported after their synthesis on cytoplasmic ribosomes is complete. Yet evidence spanning more than 50 years, from early electron micrographs of ribosomes at the outer mitochondrial membrane to modern biochemical measurements, indicates that many proteins likely begin targeting while the nascent chain is still bei",
-      "authors": "Chang Ya-Ting, Shaji Feba, Grotjahn Danielle A",
-      "journal": "BioEssays : news and reviews in molecular, cellular and developmental biology",
+      "title": "Rational Design of Hydroxylamine-Linked Ionizable Lipid Improves Antigen-Presenting Cell mRNA Delivery and Antitumor Vaccine Efficacy.",
+      "abstract": "mRNA-lipid nanoparticles (LNPs) have emerged as a transformative platform for cancer and infectious disease vaccination. The success of mRNA-LNP vaccines depends on efficient delivery and expression of mRNA in antigen\u2011presenting cells (APCs), together with immune activation that promotes vaccine\u2011induced responses. These properties are largely dictated by the chemistry of the ionizable lipid, which",
+      "authors": "Sharma Preeti, Sprecher Uri, Elia Uri",
+      "journal": "Advanced materials (Deerfield Beach, Fla.)",
       "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43191376/",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196393/",
       "source": "PubMed"
     },
     {
-      "title": "Deficiency of peripheral CD19\u207aCD24\u02b0\u2071CD38\u02b0\u2071 regulatory B cells and interleukin-10 expression/secretion is associated with immune thrombocytopenia.",
-      "abstract": "Reduced peripheral frequency of CD19+CD24hiCD38hi regulatory B cells (Bregs) has been observed in patients with immune thrombocytopenia (ITP), a blood disorder characterized by decreased platelet counts. However, whether the frequency of CD19+CD24hiCD38hi Bregs differs between ITP and other non-ITP thrombocytopenia-causing hematologic diseases remains unclear. We retrospectively analyzed a cohort ",
-      "authors": "Lin Yanping, Chen Fenglong, Wu Chengxiu",
-      "journal": "Annales de biologie clinique",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43191141/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Limosilactobacillus reuteri MLR-1109 Attenuated Kidney Stones Formation Through Degrading Oxalate and Enriching Short\u2011chain Fatty Acid-Producing Microbiota.",
-      "abstract": "Benefits of edible probiotic Limosilactobacillus reuteri covering gut microbiota regulation and renal protection are well recognized, yet its role in nephrolithiasis remains unclear. Herein, human-originated L. reuteri strains were screened for in vitro oxalate-degrading capacity, with strain MLR-1109 demonstrating 60% oxalate degradation efficiency. In ethylene glycol-induced rat and glyoxylate-i",
-      "authors": "Li Cong, Wu Yuzhuo, Zhang Shujing",
-      "journal": "Probiotics and antimicrobial proteins",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43190969/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Protective Effects of Human-Origin Bifidobacterium Animalis Subsp. Lactis B3 Cell-Free Supernatant Against Ethanol-Induced Acute Injury in GES-1 Cells: Association With Nrf2/HO-1-Related Molecular Responses.",
-      "abstract": "The in vitro measurement of free radical scavenging activity is a common initial screening method to evaluate the antioxidant potential of probiotic-derived cell-free supernatants (CFS) formulations. However, the effectiveness of this antioxidant ability and its potential to protect the gastric epithelium in vivo remain uncertain. Ethanol consumption causes oxidative damage to the gastric mucosa, ",
-      "authors": "Kan Xi, Sun Qiqi, An Jiaxin",
-      "journal": "Probiotics and antimicrobial proteins",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43190967/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Multivalent seasonal influenza vaccines containing zoonotic components: A possible approach for broader influenza protection and pandemic preparedness?",
-      "abstract": "The apparent extinction of the B/Yamagata lineage of influenza B viruses and its removal from seasonal influenza vaccines have created an opportunity to consider the inclusion of alternative influenza strains to broaden protection. This commentary explores the potential public health implications of incorporating zoonotic influenza strains, such as influenza A(H5N1), into seasonal influenza vaccin",
-      "authors": "Zhao Linlu, Marshall Caroline, Sinilait\u00e9 Angela",
-      "journal": "Canadian journal of public health = Revue canadienne de sante publique",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43190937/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Integrated miRNA-mRNA Analysis Provides New Insights Into Dynamic Responses to Thermal Stress in the Scallop Patinopecten yessoensis.",
-      "abstract": "To explore the dynamic molecular responses to thermal stress in scallops, Patinopecten yessoensis individuals were reared under a high temperature condition (25\u2103). Gill tissues were then collected at 0, 24, 48, and 72\u00a0h post-thermal stress (hpts; with 0 hpts as the baseline control). Comparative mRNA and microRNA (miRNA) transcriptome analyses were subsequently performed. The results showed that: ",
-      "authors": "Li Ming, Xu Wenhao, Wang Jingsong",
-      "journal": "Marine biotechnology (New York, N.Y.)",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43190801/",
-      "source": "PubMed"
-    },
-    {
-      "title": "[Role of Bach1-mediated Nrf2/HO-1 axis in ferroptosis and oxidative stress in diabetic nephropathy].",
-      "abstract": "Objective To investigate the role of BTB domain and CNC homolog 1 (BACH1) in the development of diabetic nephropathy (DN) and its molecular mechanism by which it mediates ferroptosis through the nuclear factor erythroid 2-related factor 2/heme oxygenase-1 (Nrf2/HO-1) signaling pathway. Methods Eight-week-old db/db mice were randomly divided into model group, BACH1-shRNA knockdown group, and negati",
-      "authors": "Long Shenghai, Wang Maitao, Tang Qilin",
-      "journal": "Xi bao yu fen zi mian yi xue za zhi = Chinese journal of cellular and molecular immunology",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43190561/",
-      "source": "PubMed"
-    },
-    {
-      "title": "[Indole-3-acetic acid alleviates atopic dermatitis by activating aryl hydrocarbon receptor to inhibit the keratinocyte IL-8 inflammatory].",
-      "abstract": "Objective To characterize tryptophan metabolism profile on the skin surface of patients with atopic dermatitis (AD), identify potential key metabolites, and investigate their protective role and underlying mechanism in AD skin inflammation. Methods Skin swab samples were collected from AD patients and age- and sex-matched healthy controls for targeted tryptophan metabolomics analysis. Orthogonal p",
-      "authors": "Gao Yuwen, Zhang Shan, Yao Xu",
-      "journal": "Xi bao yu fen zi mian yi xue za zhi = Chinese journal of cellular and molecular immunology",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43190558/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Adjuvanted, jet-injected mRNA expands the mRNA vaccine toolbox.",
-      "abstract": "Lipid nanoparticles (LNPs) are essential components of licensed mRNA vaccines that boost both mRNA delivery and vaccine immunogenicity. However, the LNP platform is also associated with adverse proinflammatory responses as well as uncontrolled vaccine biodistribution. Jet injection of mRNA is an alternate delivery strategy, but it has demonstrated limited immunogenicity relative to LNP delivery. I",
-      "authors": "Provine Nicholas M",
-      "journal": "The Journal of clinical investigation",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43190469/",
-      "source": "PubMed"
-    },
-    {
-      "title": "METTL14 Promotes Choroidal Neovascularization in Age-Related Macular Degeneration by m6A-Dependent YTHDF2 Recognition of YAP1.",
-      "abstract": "Choroidal neovascularization (CNV) is a hallmark of age-related macular degeneration (AMD), yet its underlying mechanisms remain incompletely understood. METTL14, a key component of the N6-methyladenosine (m6A) RNA methylation machinery, plays a critical role in posttranscriptional gene regulation. Herein, we demonstrated that METTL14 was significantly upregulated in CNV mouse models. Overexpressi",
-      "authors": "Yang Mei, Wang Yixiuyu, Xie Jing",
-      "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43190441/",
-      "source": "PubMed"
-    },
-    {
-      "title": "A sequence-to-function model to predict T7 transcription rates and redesign T7 expression systems with lowered production of immunogenic RNA byproducts.",
-      "abstract": "T7 RNA polymerase is widely used to produce RNA using a canonical T7 promoter; however, it will also bind to low-affinity sites to generate RNA byproducts via cryptic transcription, which reduces full-length messenger RNA (mRNA) purity and yield. When manufacturing therapeutic RNAs for clinical applications, RNA byproducts can cause adverse immunogenicity and must be removed using costly downstrea",
-      "authors": "McLellan James R, Salis Howard M",
+      "title": "mRNAfold: co-optimization of\u00a0global stability, local structure, and codon choice via suboptimal folding.",
+      "abstract": "mRNA medicines hold great promise, but designing sequences with high translation efficiency, robust stability, and manufacturability remains challenging due to the vast combinatorial space of synonymous coding sequences. Computational approaches like mRNA folding algorithms have emerged as powerful tools for co-optimizing stability and translation efficiency, yet current methods face limitations. ",
+      "authors": "Ward Max, Richardson Mary, Lin Haining",
       "journal": "Nucleic acids research",
       "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43190384/",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196340/",
       "source": "PubMed"
     },
     {
-      "title": "Impaired synthesis of both telomere strands and adaptive TERT reduction in RTEL1 ATPase-dead cells.",
-      "abstract": "Regulator of Telomere Elongation Helicase 1 (RTEL1) plays a critical role in telomere replication by disassembling DNA secondary structures such as G-quadruplexes and telomeric loops (T-loops). However, its precise mechanism remains unclear. Previously, we generated HeLa cells homozygous for ATPase-dead RTEL1. Here, we found that these cells have a 50%-77% reduction in the synthesis of both telome",
-      "authors": "Wu Guanhui, Liu Mingfeng, Zaug Arthur J",
+      "title": "Identification of cis-acting elements that regulate influenza A virus segment 7 differential mRNA splicing.",
+      "abstract": "Influenza A virus segment 7 encodes the M1 matrix protein and M2 ion channel from an unspliced primary transcript (mRNA1) and spliced mRNA2, respectively. Both proteins are essential for efficient virus replication, but the intrinsic sequences that determine segment 7 splicing balance are not fully defined. Here, we systematically investigated how conserved cis-acting splicing elements regulate se",
+      "authors": "Zhou Shu, Pinto Rute Maria, Chook Hou Wei",
       "journal": "Nucleic acids research",
       "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43190381/",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196339/",
       "source": "PubMed"
     },
     {
-      "title": "Identification and Analysis of Exosome-Related Genes in Peripheral-Blood Transcriptomics from Sepsis: Integrated Bioinformatics Analysis and Experimental Validation.",
-      "abstract": "Sepsis is a life-threatening condition driven by dysregulated inflammatory and immune responses to infection. Exosomes play critical roles in intercellular communication during systemic inflammation, yet the transcriptomic changes of exosome-related genes (ERGs) in peripheral blood during sepsis remain unclear. This study screened ERGs using peripheral-blood transcriptomic datasets to explore thei",
-      "authors": "Duan Lihua, Huang Yan, Zhou Quan",
-      "journal": "Journal of inflammation research",
+      "title": "The miR-1226-3p/MAPK1/mTOR axis accelerates diabetic endothelial dysfunction.",
+      "abstract": "Endothelial cell (EC) dysfunction, characterized by disrupted angiogenic responses and compromised vascular barrier function, is a fundamental driver of diabetic nephropathy. MicroRNAs are pivotal regulators in diabetic vasculopathy and promising therapeutic targets for diabetic vascular complications. Quantitative real-time PCR was performed to evaluate miR-1226-3p expression in type 2 diabetic n",
+      "authors": "Ma Hao, Zhang Yuqian, Yang Yang",
+      "journal": "Journal of diabetes investigation",
       "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43190104/",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196226/",
       "source": "PubMed"
     },
     {
-      "title": "YWHAG Supports Macrophage Glycolytic Reprogramming and Inflammatory Responses During Sepsis.",
-      "abstract": "Macrophage-driven hyperinflammation is a defining feature of sepsis and is closely coupled to metabolic reprogramming towards aerobic glycolysis. We investigated whether YWHAG (14-3-3\u03b3) contributes to macrophage glycolysis and to inflammatory injury in sepsis. Mice with LysM-Cre-mediated myeloid  Myeloid  Myeloid YWHAG contributes to inflammatory injury in experimental sepsis. Rescue experiments s",
-      "authors": "Lv Ying, Zhang Minheng, Wang Yubiao",
-      "journal": "Journal of inflammation research",
+      "title": "Ribosome-Tethered In Situ Sequencing for Single-Cell Translatome Analysis.",
+      "abstract": "Translational regulation plays a critical role in shaping cellular states and functions; however, approaches for spatially resolved translatome profiling at single-cell resolution remain limited. Here, we develop ribosome-tethered in situ sequencing (Ribo-ISS), an imaging-based spatial translatomics technology that enables high-throughput mapping of ribosome-associated mRNAs in intact tissues. Rib",
+      "authors": "Jiang Meng, He Xiaojie, Liu Yanxiu",
+      "journal": "ACS sensors",
       "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43190088/",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196192/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Dietary borage oil enhances phospholipid/triglyceride esterified n-6 polyunsaturated fatty acids, and gene expression for their hydrolysis/synthesis in the epidermis of essential fatty acid-deficient guinea pigs.",
+      "abstract": "Phospholipid (PL) and triglyceride (TG) metabolism are related to acylceramide (acylCer) synthesis during epidermal differentiation. Prompted by the increased acylCer synthesis with dietary borage oil (BO: 40.9% linoleic acid [LA] and 24.0% \u03b3-linolenic acid [GLA]) in the epidermis of essential fatty acid deficiency (EFAD), lipidomic, reverse transcription-polymerase chain reaction and western blot",
+      "authors": "Lee Ju-Young, Kim Kun-Pyo, Liu Kwang-Hyeon",
+      "journal": "Nutrition research and practice",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196106/",
+      "source": "PubMed"
+    },
+    {
+      "title": "mRNA delivery to the heart.",
+      "abstract": "Messenger RNA (mRNA) therapeutics offer a distinctive opportunity in cardiovascular medicine by enabling rapid, dose-tunable, non-integrating protein expression without requiring nuclear entry. This pharmacologic profile is particularly attractive after myocardial infarction (MI), when the therapeutic window for cardioprotection, angiogenesis, immune modulation, and regenerative signaling is tempo",
+      "authors": "Markale Atharva, Rihan Mohd, Magadum Ajit",
+      "journal": "Frontiers in drug delivery",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196094/",
+      "source": "PubMed"
+    },
+    {
+      "title": "When degradation safeguards synthesis: the translophagy hypothesis.",
+      "abstract": "Autophagy controls cellular proteome quality by degrading damaged and aggregated proteins. However, it has been unclear whether autophagy contributes to broader aspects of proteostasis, including protein synthesis. We explored whether autophagy maintains translational fidelity. Proteomic analysis of ubiquitylated and SQSTM1/p62 (sequestosome 1)-associated proteins from autophagy-deficient mouse br",
+      "authors": "Korolchuk Mykola V, Kataura Tetsushi",
+      "journal": "Autophagy reports",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196045/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Microgravity-induced mRNA and miRNA deregulation in 3D murine osteoblast-endothelial co-cultures on board the International Space Station.",
+      "abstract": "Microgravity profoundly alters bone homeostasis, but the underlying molecular mechanisms remain unclear. Using a 3D murine osteoblast-endothelial co-culture exposed to real microgravity on the International Space Station, we investigated how gravitational unloading affects miRNA/mRNA regulation and key pathways involved in adhesion, extracellular matrix, cytoskeleton, and osteoblast differentiatio",
+      "authors": "Maric Irena, Martorana Emanuele, Pece Roberta",
+      "journal": "Frontiers in bioengineering and biotechnology",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195824/",
+      "source": "PubMed"
+    },
+    {
+      "title": "High expression of APOL1 in peripheral blood and its correlation with acute myocardial infarction.",
+      "abstract": "APOL1 is an apolipoprotein and a component of high - density lipoprotein (HDL). It is primarily associated with lipid metabolism, immune defense, and regulation of intracellular homeostasis. This study aims to investigate the association between APOL1 and the presence of acute myocardial infarction (AMI). Peripheral blood samples were collected from 74 patients with AMI and 60 comparison participa",
+      "authors": "Zheng Chenyue, Meng Heyu, Ruan Jianjun",
+      "journal": "PeerJ",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195797/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Organ-Selective Lipid Nanoparticles: A Landscape Review of Mechanisms, Applications, and Translational Challenges.",
+      "abstract": "Lipid nanoparticles (LNPs) are the dominant clinical platform for nucleic acid delivery, as shown by liver-directed patisiran and intramuscular mRNA-based COVID-19 vaccines. Neither involved engineered organ selectivity. Conventional four-component LNPs accumulate mainly in the liver after systemic administration, which limits their use to hepatocyte-targeted therapies. Selective organ targeting (",
+      "authors": "Koynova-Tenchov Rumiana",
+      "journal": "ACS pharmacology & translational science",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195618/",
+      "source": "PubMed"
+    },
+    {
+      "title": "The Pediatric Airway Epithelium Generates Heavy Chain 3-Modified Hyaluronan in Response to RSV Infection.",
+      "abstract": "Respiratory syncytial virus (RSV) infection induces significant structural remodeling of the pulmonary extracellular matrix (ECM). While in vivo models demonstrate increased tissue synthesis of pre-alpha-inhibitor (P\u03b1I) and heavy chain 3 (HC3), which covalently modifies and stabilizes hyaluronan (HA), the primary cellular source of this modification remains unclear. We investigated whether the ped",
+      "authors": "Clark Sydney J, Tang Fengying, Rich Lucille M",
+      "journal": "Proteoglycan research",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195594/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Early spliceosomal complexes: molecular mechanisms of assembly, dynamics, and regulation.",
+      "abstract": "Pre-mRNA splicing is catalyzed by the spliceosome, a ribonucleoprotein complex that undergoes extensive structural and compositional remodeling throughout the splicing cycle. Splicing begins with the stepwise assembly of early spliceosomal complexes, including the E, A, and B complexes, through which splice-site recognition is progressively coupled to structural and compositional rearrangements th",
+      "authors": "Nemcekova Daniela, Kretova Miroslava, Cipakova Ingrid",
+      "journal": "Frontiers in molecular biosciences",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195420/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Curcumin-loaded ZIF-8/dECM hydrogel promotes chondrogenic differentiation of BMSCs in vitro.",
+      "abstract": "Cartilage defects remain difficult to repair because articular cartilage has limited intrinsic regenerative capacity. To investigate a cellular response relevant to cartilage repair, we examined SOX9 and type II collagen expression in bone marrow mesenchymal stromal cells (BMSCs) during in vitro chondrogenic induction. We compared BMSCs cultured with decellularized extracellular matrix (dECM) alon",
+      "authors": "Wu Xiaoguang, Chen Bo, Chen Pu",
+      "journal": "Biochemistry and biophysics reports",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195403/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Modified mRNA as a pulsed targeting for cardiac repair: opportunities and translational hurdles.",
+      "abstract": "From the molecular and cellular perspective, heart failure occurs due to the loss of the contractile unit of the left ventricle: cardiomyocytes (CMs). Thus, methods for remuscularizing the myocardium via the administration of exogenous cells or by inducing the proliferation of pre-existing CMs are increasingly compelling topics of investigation. Cell-based approaches offer the most direct route to",
+      "authors": "Wang Yongyu, Hu Minjie, Wu Yalin",
+      "journal": "Frontiers in bioengineering and biotechnology",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195128/",
       "source": "PubMed"
     },
     {
@@ -354,6 +363,15 @@
       "source": "arXiv"
     },
     {
+      "title": "Bacteriocyte-enriched host metabolic genes as potential RNAi targets for controlling Sitobion miscanthi.",
+      "abstract": "Aphids depend on the obligate symbiont Buchnera aphidicola for essential nutrients, yet the host metabolic mechanisms sustaining this symbiosis remain unclear. Using comparative transcriptomics of bacteriocyte, embryo, and residual body tissue samples from the wheat aphid Sitobion miscanthi, we identified bacteriocyte-enriched genes involved in purine and ornithine metabolism. Tissue-specific expr",
+      "authors": "Yu Cheng, Yanxia Liu, Yong Zhang",
+      "journal": "Pest management science",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43194358/",
+      "source": "PubMed"
+    },
+    {
       "title": "Plant Species-to-Species Transfer of RNA-directed DNA Methylation.",
       "abstract": "Small interfering RNAs (siRNAs) are mobile within plants, cross graft functions, and move between different plant species during parasitism. These siRNAs target RNA-level post-transcriptional gene silencing (PTGS) in each of these cases. Plant siRNAs can also target cytosine DNA methylation via the process of RNA-directed DNA methylation (RdDM), but whether RdDM can be transferred during natural p",
       "authors": "Edwards Seth A, Kramer Marianne C, Adhikari Supral",
@@ -525,15 +543,6 @@
       "source": "PubMed"
     },
     {
-      "title": "Expression Profiling and RNA Interference Analysis of Rheb in Relation to Growth and Molting in ",
-      "abstract": "Ras homolog enriched in brain (Rheb) is a small GTPase and a key upstream regulator of the mechanistic target of rapamycin (mTOR) signaling pathway. Although Rheb has been characterized in ",
-      "authors": "Feng Wenrong, Zhou Lishui, Li Jianlin",
-      "journal": "Animals : an open access journal from MDPI",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43175758/",
-      "source": "PubMed"
-    },
-    {
       "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
       "abstract": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowi",
       "authors": "Jiahao Zhang, Shiyu Jiang, Xinyue Xu",
@@ -696,6 +705,105 @@
       "source": "arXiv"
     },
     {
+      "title": "Regulatory T cell plasticity in multiple sclerosis: the emerging role of lncRNAs in FOXP3 control.",
+      "abstract": "Regulatory T cell (Treg) dysfunction and pathogenic reprogramming are central to the breakdown of peripheral tolerance in multiple sclerosis (MS). While the transcription factor FOXP3 dictates Treg identity, the molecular switches governing its epigenetic stability in inflammatory microenvironments remain incompletely understood. Emerging evidence positions long non-coding RNAs (lncRNAs) as critic",
+      "authors": "Nouri Sina, Mardi Amirhossein, Jadidi-Niaragh Farhad",
+      "journal": "RNA biology",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196570/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Correction: Long non-coding RNA cancer susceptibility candidate 9 regulates the malignant biological behavior of nasopharyngeal carcinoma cells by targeting miR-497-5p/Wnt3a/\u03b2-catenin signaling pathway.",
+      "abstract": "[This corrects the article DOI: 10.3389/fonc.2022.807052.].",
+      "authors": "Lei Yue, Luo Wenlong, Gong Qiuyue",
+      "journal": "Frontiers in oncology",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195863/",
+      "source": "PubMed"
+    },
+    {
+      "title": "MicroRNAs, long non-coding RNAs and circular RNAs in liver diseases: from pathogenesis to therapy.",
+      "abstract": "Liver disease progresses through a shared cascade of cellular injury, chronic inflammation, tissue scarring and eventual organ failure or cancer. Non-coding RNAs (ncRNAs), particularly microRNAs (miRNAs), long ncRNAs (lncRNAs) and circular RNAs (circRNAs), have emerged as important regulators of these processes. In the liver, ncRNA function is highly context-dependent and varies across hepatocytes",
+      "authors": "Huang Yi, Lu Hongkun, Bayatpour Sareh",
+      "journal": "eGastroenterology",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195702/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Exosome-like nanoparticles derived from medicine-food homologous resources in metabolic diseases: from natural nanocarriers to cross-kingdom metabolic regulation.",
+      "abstract": "Metabolic diseases arise from interconnected disturbances in glucose and lipid metabolism, redox balance, inflammatory signaling, mitochondrial function, and intestinal homeostasis. Although existing therapies can improve metabolic control, their long-term effectiveness and tolerability remain variable. Medicine-food homologous resources provide a rich source of bioactive compounds with potential ",
+      "authors": "Cai Guida, Liang Peiyi, Zhong Liuxi",
+      "journal": "Frontiers in pharmacology",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195387/",
+      "source": "PubMed"
+    },
+    {
+      "title": "RNA-binding proteins in cardiovascular disease exert context-dependent functions: mechanisms, biomarker potential, and therapeutic targeting.",
+      "abstract": "RNA-binding proteins (RBPs) shape post-transcriptional regulatory networks in the cardiovascular system by modulating alternative splicing, RNA editing, RNA stability, translation, subcellular localization, and noncoding RNA metabolism. The integration of crosslinking immunoprecipitation sequencing, long-read transcriptomics, and single-cell and spatial multi-omic profiling now enables researchers",
+      "authors": "Zhang Yifei, Li Yusheng, Yang Wuxiao",
+      "journal": "Frontiers in cardiovascular medicine",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195381/",
+      "source": "PubMed"
+    },
+    {
+      "title": "A predicted ",
+      "abstract": "Androgenetic alopecia (AGA) is a common, androgen-driven disorder of progressive hair follicle miniaturization for which treatment options remain limited. Impaired autophagy has already been reported in AGA hair follicles and linked to premature catagen and follicular miniaturization. This study aimed to identify autophagy-related signature genes in AGA and further explored the predicted upstream ",
+      "authors": "Weng Haiyan, Cha Pengfei, He Yu",
+      "journal": "Frontiers in molecular biosciences",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43194898/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Retraction Note: ALKBH5-mediated m",
+      "abstract": "",
+      "authors": "Chen Shuo, Zhou Liwu, Wang Yang",
+      "journal": "Cancer cell international",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43194109/",
+      "source": "PubMed"
+    },
+    {
+      "title": "The diagnostic value of LncRNA HNF1A-AS1 for nasopharynx cancer and its regulation of malignant progression via miR-149-5p.",
+      "abstract": "Nasopharyngeal carcinoma (NPC) is a prevalent head and neck malignancy in southern China, and urgently needs biomarkers for early diagnosis. This study aims to explore the diagnostic value and regulatory mechanism of LncRNA HNF1A-AS1 in nasopharyngeal carcinoma. In this study, 108 patients with NPC and 132 benign lesion controls were included. HNF1A-AS1 and miR-149-5p expression in serum were dete",
+      "authors": "Liu Bin, Fang Zhibing, Wang Yang",
+      "journal": "World journal of surgical oncology",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43194098/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Therapeutic targeting of the SLC39A13-AS1/TCF20/RUNX1 axis inhibits glutamine metabolism and ovarian cancer progression.",
+      "abstract": "\"Glutamine addiction\" is among the key features of tumor metabolic reprogramming and is an important target for tumor therapy. Unfortunately, the mechanisms underlying the abnormal expression of genes related to glutamine metabolism in ovarian cancer (OC) remain unclear. Here, we conducted in vitro and in vivo experiments, integrated data from multiple bioinformatics databases and demonstrated tha",
+      "authors": "Zhang Zi-Hui, Li Shuang, Li Bing-Shu",
+      "journal": "Cellular and molecular life sciences : CMLS",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43193657/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Author Correction: LIMIT is an immunogenic lncRNA in cancer immunity and immunotherapy.",
+      "abstract": "",
+      "authors": "Li Gaopeng, Kryczek Ilona, Nam Jutaek",
+      "journal": "Nature cell biology",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43193573/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Long Non-Coding RNAs in Poultry Immune Responses: Epigenetic Mechanisms and Roles in Major Bacterial Diseases.",
+      "abstract": "Infectious diseases of poultry impose enormous economic burdens on global agricultural systems. However, conventional control strategies including vaccination, antimicrobial therapy, and biosecurity are increasingly constrained by pathogen antigenic variation, the accelerating spread of antimicrobial resistance (AMR), and the structural vulnerabilities inherent to high-density commercial productio",
+      "authors": "Hassan Irtqa, Niaz M Khuzema, Umar Talha",
+      "journal": "Microbial pathogenesis",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43192740/",
+      "source": "PubMed"
+    },
+    {
       "title": "LncRNA HOXA11-AS Promotes Ovarian Cancer Immune Evasion by Suppressing CD8",
       "abstract": "The role of long non-coding RNA HOXA11-AS in ovarian cancer (OC) immunity remains unclear. This study explored its role and mechanism in CD8+ T cell-mediated immune responses. HOXA11-AS expression and its associations with prognosis and CD8+ T cell infiltration were analyzed using The Cancer Genome Atlas. Its functional effects were assessed in SKOV3 and OVCAR3 cells using qRT-PCR, CCK-8, EdU, Tra",
       "authors": "Wang Beili, Wei Xiaoqing, Yang Liang",
@@ -777,105 +885,6 @@
       "source": "PubMed"
     },
     {
-      "title": "Re-checking the in silico specificity of published RT-qPCR primer pairs across transcript catalog releases.",
-      "abstract": "The in silico specificity of a reverse transcription quantitative PCR assay is checked against one release of a changing transcript catalog: GENCODE release 47 roughly tripled the annotated human long noncoding RNA transcripts. We developed an open-source tool that re-checks primer pairs against 2 or more catalog releases, reports when each pair began to match more than 1 gene and where the added ",
-      "authors": "Tani Hidenori",
-      "journal": "Molecular genetics and genomics : MGG",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43184759/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Hypoxia-induced ",
-      "abstract": "Gastric cancer is a common malignant tumor and the hypoxic microenvironment plays a key role in its growth. Hypoxic microenvironment drives gastric cancer progression, yet the role of hypoxia-responsive lncRNAs remains to be fully characterized. We discovered that ",
-      "authors": "Xu Tao, Si Guowei, Zhao Feiyu",
-      "journal": "iScience",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43182583/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Transcriptome analysis reveals key lncRNAs and mRNAs in testes between high- and low-fertility sheep.",
-      "abstract": "Testicular development and spermatogenesis are key determinants of sheep fertility. However, the molecular regulatory mechanisms underlying differences in fertility between high- and low-fertility sheep remain poorly understood. In this study, three healthy TZH sheep (low fertility) and three healthy STH sheep (high fertility) were used for testicular tissue collection, followed by transcriptome s",
-      "authors": "Guo Hongyu, Wang Zhiwu, Zhang Li",
-      "journal": "Frontiers in genetics",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43182501/",
-      "source": "PubMed"
-    },
-    {
-      "title": "LIPTER, a cardiomyocyte-enriched long noncoding RNA, controls cardiac cytoskeletal maturation and is regulated by a cardiomyocyte-specific enhancer.",
-      "abstract": "Cardiac development is characterized by a complex series of molecular, cytoskeletal and electrophysiological changes that guarantee the proper functioning of adult cardiomyocytes (CMs). These changes are defined by cell-type-specific transcriptional rewiring of progenitor cells to form CMs, and are regulated by various epigenetic elements, such as long noncoding RNAs (lncRNAs). LncRNAs are versati",
-      "authors": "Koslowski Svenja, Zheng Wenhao, Benzaki Marouane",
-      "journal": "Journal of molecular and cellular cardiology plus",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43182288/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Influenza A virus infection activates novel exons antisense to the suppressed host gene XRRA1.",
-      "abstract": "Influenza A virus (IAV) infection drives extensive transcriptional reprogramming of the host cell; however, the functional impact of virus-induced non-coding RNA architectures remains poorly understood. Here, we identify a striking, virus-induced transcriptional activation characterized by a 10-exon [Formula: see text] elongation of the long non-coding RNA locus ENSG00000293324 (designated XRRA1-A",
-      "authors": "Song Mingzhou",
-      "journal": "Molecular genetics and genomics : MGG",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43181601/",
-      "source": "PubMed"
-    },
-    {
-      "title": "RETRACTION: Long Noncoding RNA MNX1-AS1 Contributes to Lung Cancer Progression Through the miRr-527/BRF2 Pathway.",
-      "abstract": "H. Liu, L. Han, Z. Liu, N. Gao, \"Long Noncoding RNA MNX1-AS1 Contributes to Lung Cancer Progression Through the miRr-527/BRF2 Pathway,\" Journal of Cellular Physiology 234, no. 8 (2019): 13843-13850, https://doi.org/10.1002/jcp.28064. The above article, published online on 07 January 2019 in Wiley Online Library (wileyonlinelibrary.com) has been retracted by agreement between the journal Editor-in-",
-      "authors": "",
-      "journal": "Journal of cellular physiology",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43181022/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Liposomal Encapsulation of ASO-lncRPAR Inhibits Glioblastoma Progression by Modulating Impaired Ribosome Biogenesis Checkpoint Response via RPL5-PSMB2.",
-      "abstract": "Glioblastoma is the most lethal intracranial tumor with unfavorable prognoses. The canonical tumor suppressor p53 is involved in versatile cell processes to regulate cancer progression. The ribosomal proteins-MDM2-P53 pathway is well-recognized as a critical surveillance network for p53 stabilization during ribosomal stress. Known as a sensor-effector, ribosomal protein L5 (RPL5) plays an importan",
-      "authors": "Gao Jiajia, Yin Xianyong, Wang Shan",
-      "journal": "Exploration (Beijing, China)",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43180885/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Nanomaterial-Enabled Targeting of Methylation-Associated Pathways in Glioma: From Functional Gene Regulation to Emerging Epigenetic and Epitranscriptomic Reprogramming.",
-      "abstract": "Glioma therapy remains limited by the blood-brain barrier, diffuse invasion, molecular heterogeneity, and resistance to temozolomide, radiotherapy, and immunotherapy. DNA and RNA methylation have emerged as important regulators of these therapeutic barriers. MGMT promoter methylation and MGMT expression influence temozolomide sensitivity, whereas RNA methylation regulators, including METTL3, ALKBH",
-      "authors": "Zhu Bochi, Mao Xijing, Gong Xiyu",
-      "journal": "International journal of nanomedicine",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43180824/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Long Intergenic Noncoding Repeat-Rich Sense-Antisense (LINC-RSAS) RNA Assessment in Studies on Sertoli Cell Aging.",
-      "abstract": "Sertoli cells are essential for maintaining spermatogenesis, blood-testis barrier integrity, and homeostasis throughout the lifespan of an organism. Long noncoding RNAs (lncRNAs), including Long Intergenic Noncoding Repeat-rich Sense-Antisense (LINC-RSAS), are increasingly recognized as critical players in cellular and molecular aging processes. This chapter outlines detailed, integrated protocols",
-      "authors": "Danga Ajay Kumar, Rath Pramod C",
-      "journal": "Methods in molecular biology (Clifton, N.J.)",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43179438/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Global research trends of long non-coding RNA in CC: bibliometric and visual analysis.",
-      "abstract": "Cervical cancer (CC) is one of the most common malignant tumors among women worldwide, with high incidence and mortality rates. Timely diagnosis and treatment are crucial for improving patient survival. Long non-coding RNAs (lncRNAs) play a significant role in the occurrence and progression of tumors, particularly in CC, where their expression patterns are closely related to HPV infection and tumo",
-      "authors": "Wang Yan, Bin Jian-Feng, Zha He",
-      "journal": "Medical oncology (Northwood, London, England)",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43179343/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Transcriptional and Post-transcriptional Features of human expanded potential stem cells.",
-      "abstract": "Human expanded potential stem cells (hEPSCs) have reported embryonic and extraembryonic differentiation competence, yet the molecular features associated with their developmental potential remain incompletely understood; here, we compared hEPSCs with naive and primed human embryonic stem cells (hESCs) using RNA sequencing to delineate their transcriptomic landscapes, revealing that genes upregulat",
-      "authors": "Pang Jiayi, Ma Zihan, Fu Haifeng",
-      "journal": "Stem cells (Dayton, Ohio)",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43179121/",
-      "source": "PubMed"
-    },
-    {
       "title": "An Evaluation on the Role of Non-Coding RNA in HIV Transcription and Latency: A Review",
       "abstract": "The existence of latent cellular reservoirs is recognized as the major barrier to an HIV cure. Reactivating and eliminating \"shock and kill\" or permanently silencing \"block and lock\" the latent HIV reservoir, as well as gene editing, remain promising approaches, but so far have proven to be only partially successful. Moreover, using latency reversing agents or \"block and lock\" drugs pose additiona",
       "authors": "Xiangshuai Liu",
@@ -903,6 +912,87 @@
       "source": "arXiv"
     },
     {
+      "title": "Novel circular RNA Clk1 attenuates intestinal ischemia/reperfusion-induced acute lung injury by maintaining cellular and mitochondrial iron homeostasis.",
+      "abstract": "Dysregulated circular RNA (circRNA) expression is closely associated with critical cellular processes, including inflammatory cascades and ferroptosis. Whether circRNAs contribute to acute lung injury arising from intestinal ischemia/reperfusion (II/R-ALI) is, however, still poorly defined. We therefore set out to determine whether and how circRNA-Clk1 participates in II/R-ALI and which iron-handl",
+      "authors": "Gu Yunfan, Dong Hui, Wang Yanjun",
+      "journal": "Clinical and translational medicine",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196796/",
+      "source": "PubMed"
+    },
+    {
+      "title": "A responsive core/shell fiber co-delivering Bcl-2 siRNA and doxorubicin hydrochlo ride for combined tumor therapy.",
+      "abstract": "The core/shell structure fibrous membrane loaded with Bcl-2 siRNA and doxorubicin hydrochloride was prepared by coaxial electrospinning technology, which is a pH-responsive local drug delivery system for the synergistic treatment of breast cancer. Doxorubicin hydrochloride and Bcl-2 siRNA were loaded into pH-responsive metal-framework material zeolite imidazole framework-8 and mesoporous polydopam",
+      "authors": "Wen Shiyun, Xu Minghui, Wang Qiuxiang",
+      "journal": "Journal of biomaterials science. Polymer edition",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196384/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Mechanical memory in cancer therapy resistance: matrix stiffness, immune evasion, DNA repair and epigenetic plasticity.",
+      "abstract": "Therapy resistance remains a major obstacle in oncology. It has traditionally been attributed to genetic mutations, clonal selection, drug efflux, enhanced DNA repair, evasion of cell death, maintenance of stem-like states and immunosuppression. Yet solid tumors do not evolve through genetic and biochemical programs alone. Their physical microenvironment also exerts a profound and lasting influenc",
+      "authors": "Fu Linlin, Ma Fei, Tang Siying",
+      "journal": "Frontiers in cell and developmental biology",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195506/",
+      "source": "PubMed"
+    },
+    {
+      "title": "SELENOP+ Macrophages Drive Ferroptosis Resistance in Lung Squamous Cell Carcinoma via Phospholipid Metabolic Rewiring and Selenoprotein Signaling.",
+      "abstract": "The dynamic evolution of the tumor microenvironment (TME) is a critical driver of cancer progression and therapy resistance in lung squamous cell carcinoma (LUSC). This study utilized single-cell RNA sequencing on patient-matched normal, early-stage, and mid-stage tissues to systematically reveal the dynamic remodeling of the TME during LUSC progression. Macrophages were identified as pivotal sign",
+      "authors": "Xu Bo, Xu Xiaofan, Liu Kai",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43194778/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Targeting Ferroptotic Susceptibility Through circSHC2 Restoration Enhances Bevacizumab Efficacy in Hepatocellular Carcinoma.",
+      "abstract": "Ferroptotic susceptibility represents a potential therapeutic vulnerability in hepatocellular carcinoma (HCC). However, whether its endogenous regulation can be harnessed to enhance treatment efficacy remains unclear. Here, the circular RNA circSHC2 is identified as an endogenous regulator of ferroptotic susceptibility in HCC. CircSHC2 is downregulated in HCC tissues, and its restoration suppresse",
+      "authors": "Wang Zhuoran, Zhang Cunzhen, Chen Xi",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43194709/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Breaking Barriers, Building Connections: Highlights from the 2026 Oligo Meeting in Denver.",
+      "abstract": "The 22nd Annual Meeting of the Oligonucleotide Therapeutics Society (OTS), held in Denver, Colorado, on October 11-14, 2026, brought together nearly 1,000 participants from academia, industry, and patient communities to discuss the latest advances in oligonucleotide therapeutics. The scientific program covered innovations in oligonucleotide chemistry, mechanisms of action, delivery technologies, p",
+      "authors": "Allen Sarah J, Harris-Mostert Emilio, Alterman Julia F",
+      "journal": "Nucleic acid therapeutics",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43194308/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Activity-dependent release of 5'tRF GluCTC modulates neuronal molecular networks in a human induced pluripotent stem cell-derived neuronal model.",
+      "abstract": "tRNA-derived fragments (tRFs) are emerging regulators of gene expression, yet their role in neuronal stress responses remains poorly defined. Here, we investigated the activity-dependent generation and extracellular release of 5'tRF GluCTC in human induced pluripotent stem cell (hiPSC)-derived cortical neurons. Pharmacological induction of neuronal hyperexcitability using glutamate and picrotoxin,",
+      "authors": "Stewart Rachel, Zaheer Saad, D\u00fcssmann Heiko",
+      "journal": "Cell death & disease",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43193503/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Dual-Responsive Hydrogel Microspheres Deliver Ganoderic Acid A-Quantum Dot-EV-Mito Complexes to Attenuate Mitochondrial Dysfunction and Early Osteoarthritis Progression.",
+      "abstract": "Osteoarthritis (OA) is a debilitating degenerative joint disease driven by a pathological self-perpetuating cycle of oxidative stress, mitochondrial dysfunction, and chronic inflammation. Although current clinical interventions can alleviate symptoms and improve joint function, approved disease-modifying therapies capable of halting or reversing OA progression remain unavailable. Here, we introduc",
+      "authors": "Wang Fangxing, Chen Chen, Rao Xianliang",
+      "journal": "ACS applied materials & interfaces",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43193324/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Localized delivery of ",
+      "abstract": "Immune checkpoint inhibitors (ICIs) frequently cause immune-related colitis (irColitis), but the mechanisms driving this toxicity remain poorly understood and current corticosteroid-based management can compromise antitumor efficacy. We integrated single-cell RNA sequencing and spatial transcriptomics of colonic biopsies from patients with irColitis, ICI-treated patients without immune-related adv",
+      "authors": "Zhou Qingyang, Liu Jin, Xu Zhan",
+      "journal": "Journal for immunotherapy of cancer",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43193124/",
+      "source": "PubMed"
+    },
+    {
       "title": "Localized Drug Delivery to the Mouse Articular Joint Using Mini Osmotic Pumps.",
       "abstract": "Localized drug delivery to the articular joint is an important experimental strategy in musculoskeletal research, enabling sustained therapeutic exposure while minimizing systemic effects to overcome limitations of traditional intra-articular injections, such as rapid drug clearance, repeated anesthesia exposure, and variability in drug concentrations over time. Mini osmotic pumps provide a reliab",
       "authors": "Shehadeh Tarek Haj, Elbarbary Reyad A, Kamal Fadia",
@@ -927,114 +1017,6 @@
       "journal": "Nucleic acids research",
       "date": "2026-12-16",
       "link": "https://pubmed.ncbi.nlm.nih.gov/43190383/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Injected extracellular vesicles and other nanoparticles hitchhike on erythrocytes and platelets from circulation towards organ clearance.",
-      "abstract": "The application of extracellular vesicles (EVs) for targeted delivery of drugs, proteins, and RNA to specific cell types or organs is a promising approach in molecular therapy. However, to achieve efficient and targeted delivery, it is crucial to improve our understanding of the fate of injected EVs in terms of tissue and cellular biodistribution. Studies by us and others in mouse models have demo",
-      "authors": "Pavlova Svetlana, Mamand Doste R, Hagey Daniel W",
-      "journal": "Extracellular vesicle",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43190263/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Lactylation and radiation response in colorectal cancer: a critical evidence map and validation roadmap.",
-      "abstract": "Lysine lactylation links metabolism with chromatin regulation and protein function, but its contribution to colorectal cancer (CRC) radiation response requires evidence that separates modification-specific effects from broader metabolic changes. This narrative review critically maps CRC mechanisms, irradiation experiments, and computational and clinical studies. Direct CRC irradiation studies with",
-      "authors": "Yang Kaifu, Piao Zhengri",
-      "journal": "Frontiers in oncology",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43189814/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Artificial intelligence in precision mRNA therapeutics: Towards genomic language models and multi-agent virtual humans.",
-      "abstract": "The success of COVID-19 vaccines has validated mRNA as a versatile therapeutic platform, whose expanding clinical spectrum covers immunotherapeutics for oncology (targeting oncogenes and tumour suppressor genes), autoimmunity, and infectious diseases, as well as non-immunotherapeutic applications. However, challenges in stability, delivery efficiency, and immunogenicity persist. This Review outlin",
-      "authors": "Tan Tingting, Diao Yizhu, Yu Xueyao",
-      "journal": "Acta pharmaceutica Sinica. B",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43189260/",
-      "source": "PubMed"
-    },
-    {
-      "title": "BTNL9 suppresses lung adenocarcinoma progression and is associated with tumor immune microenvironment remodeling and mitochondrial metabolic reprogramming.",
-      "abstract": "Lung adenocarcinoma (LUAD) is a leading cause of cancer death with limited therapeutic options. Butyrophilin-like protein 9 (BTNL9) is downregulated in multiple cancers, but its role in LUAD remains unclear. Public bulk and single-cell transcriptomic datasets were analyzed to assess BTNL9 expression and its associations with patient prognosis and immune-cell infiltration. Tissue expression was exa",
-      "authors": "Song Minmin, Jia Junli, Li Shijia",
-      "journal": "Frontiers in immunology",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43189194/",
-      "source": "PubMed"
-    },
-    {
-      "title": "miR-770-3p regulates hepatic PCSK5 in type 2 diabetes-associated steatohepatitis.",
-      "abstract": "Circulating microRNAs (miRNAs) in K2-EDTA plasma extracellular-vesicle (EV)-enriched fractions may reflect hepatic gene dysregulation in type 2 diabetes (T2D)-associated metabolic dysfunction-associated steatohepatitis (MASH), but carrier identity, delivery, and endogenous regulation require distinct evidence. We sought a functionally supported candidate miRNA-mRNA relationship using cross-source ",
-      "authors": "Zhu He, He Xiaoyu, Zhang Na",
-      "journal": "RNA biology",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43188671/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Mechanisms of nebulized anti-FAP-engineered exosomes encapsulating pirfenidone for targeted therapy of pulmonary fibrosis.",
-      "abstract": "Pulmonary fibrosis (PF) is a progressive and often fatal interstitial lung disease with limited therapeutic options. Although pirfenidone (PFD) is an approved antifibrotic agent, its clinical efficacy is constrained by poor lesion-specific delivery and systemic adverse effects associated with conventional administration. In this study, we developed anti-FAP-engineered exosomes encapsulating PFD fo",
-      "authors": "Chen Hongjie, Zhang Guorui, Kang Chaonan",
-      "journal": "Journal of translational medicine",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43188258/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Unlocking new opportunities for mRNA technology and delivery using artificial intelligence.",
-      "abstract": "Messenger RNA (mRNA) has emerged as a clinically validated therapeutic platform with applications in vaccination, protein replacement, gene modulation and cellular engineering. However, optimizing mRNA sequence design, delivery systems, manufacturing processes and clinical translation remains challenging because these factors interact across multiple chemical and biological scales. Traditional emp",
-      "authors": "You Xinru, Zeng Yi, Mahmoudi Mahyar",
-      "journal": "Nature reviews. Chemistry",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43187676/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Macrophage-derived CCL13 drives uterine fibrosis via SIX1-SPP1 signaling in CCR1-expressing fibroblasts.",
-      "abstract": "Uterine scarring (US), a prevalent sequela of cesarean sections and uterine surgeries, significantly impairs reproductive outcomes. However, cellular and molecular mechanisms driving US remain elusive. Through single-cell RNA sequencing of human myometrial tissues, we identified pathological expansions of secreted phosphoprotein 1-positive (SPP1",
-      "authors": "Cheng Juan, Zhang Siqi, Chen Zhiyu",
-      "journal": "Signal transduction and targeted therapy",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43187578/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Aptamer/peptide/hyaluronic acid-functionalized nanoprobe for in situ detection of multiple RNAs in heterogeneous circulating tumor cells from lung cancer patients.",
-      "abstract": "Simultaneous analysis of multiple RNA biomarkers in circulating tumor cells (CTCs) offers a novel strategy for non-invasive early tumor diagnosis and precision medicine. However, the accurate detection of intracellular RNA markers is hindered by tumor heterogeneity and limited fidelity of current methods. Herein, we developed a multifunctional nanoprobe for in situ detection of nucleic acid biomar",
-      "authors": "Zhou Yu-Jia, Lei Jin-Ju, Xu Ling-Yun",
-      "journal": "International journal of biological macromolecules",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43187001/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Advances in viral vector-based delivery systems for genome editing in plants.",
-      "abstract": "Sustainable crop improvement requires genome editing strategies that are rapid, precise, scalable, and applicable across diverse plant genotypes. Although CRISPR-Cas technologies have transformed plant biotechnology, their broader use remains limited by inefficient reagent delivery, genotype-dependent transformation, tissue culture requirements, and challenges in recovering transgene-free edited p",
-      "authors": "Awan Muhammad Jawad Akbar, Masood Mariyam, Jamil Mahnoor",
-      "journal": "Biotechnology advances",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43186832/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Molecular Trajectories of Infant Airway Immune Development and Allergic Disease Inception.",
-      "abstract": "Asthma and allergic diseases often begin in early childhood, but molecular events in the airway epithelium preceding disease onset remain poorly defined; thus, understanding when and how airway developmental trajectories diverge may suggest targeted preventive strategies. To characterize airway epithelial transcriptomic development during infancy, evaluate the influence of perinatal risk factors, ",
-      "authors": "Altman Matthew C, Cox Madison S, Hartert Tina",
-      "journal": "JAMA pediatrics",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43185208/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Hybrid Nanoparticulated mRNA Nasal Vaccine with Planar Nanostructures for Mucosal Cancer Vaccination.",
-      "abstract": "Messenger RNA (mRNA) therapeutics have emerged as promising cancer immunotherapies. Nevertheless, nasal delivery of mRNA remains challenging due to decreased nanoparticle stability and limited penetration through the nasal mucus layer. Here, we present a hybrid mRNA delivery system that integrates inorganic planar nanosheets exfoliated from layered double hydroxides (LDHs) with a lipid component. ",
-      "authors": "Jeong Hayoon, Kim Young A, Kim Hongjae",
-      "journal": "ACS nano",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43182791/",
       "source": "PubMed"
     },
     {
@@ -1065,6 +1047,69 @@
       "source": "arXiv"
     },
     {
+      "title": "A G282V substitution in the DI-DII hinge of Zika virus envelope protein impairs viral entry and attenuates neurovirulence while retaining immunogenicity and reducing viral dissemination in mice.",
+      "abstract": "Zika virus (ZIKV) infection can cause congenital and neurologic disease, yet no licensed vaccine is available. Development of a live-attenuated ZIKV vaccine requires reducing pathogenicity while retaining sufficient replication and antigen expression to elicit protective immunity. Here, we investigated glycine 282 (G282), a conserved residue in the domain I-domain II (DI-DII) hinge of the ZIKV env",
+      "authors": "Wang Hui, He Meng-Jiao, Wang Wei-Yong",
+      "journal": "Journal of virology",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196808/",
+      "source": "PubMed"
+    },
+    {
+      "title": "The association of Guillain-Barr\u00e9 syndrome with COVID-19 - a comprehensive post-pandemic review.",
+      "abstract": "Guillain-Barr\u00e9 syndrome (GBS) is an acute immune-mediated polyneuropathy, often triggered by preceding infections. Since the emergence of the COVID-19 pandemic, significant attention has been focused on the potential association between SARS-CoV-2 infection, COVID-19 vaccination, and the development GBS. This study critically reviews and synthesizes current evidence regarding these associations in",
+      "authors": "Ferenc Klara, Maciejowska Urszula, Derechowski Szymon",
+      "journal": "Postepy psychiatrii neurologii",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43194819/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Repurposing mRNA Vaccines as Universal Boosters to Potentiate Adoptive T Cell Therapy for Solid Tumors.",
+      "abstract": "Adoptive T cell therapy for solid tumors is often limited by poor T-cell persistence and insufficient infiltration into tumors. Here, we describe an mRNA vaccine-based strategy to enhance engineered T-cell therapy without requiring vaccine antigens to directly engage individual engineered receptor. Rather than stimulating T cells through their engineered receptors, our approach uses tumor-irreleva",
+      "authors": "Li Hongjian, Zhang Youming, Hu Yating",
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43194665/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Effect of Hollow Microneedle Geometry on Puncture Performance and Immune Responses.",
+      "abstract": "The intradermal (i.d.) administration route is attracting attention as a vaccine delivery site due to the abundance of antigen-presenting cells in the skin. We previously reported that arranging micropillars around hollow microneedles (hMNs) led to improved injection success rates and enabled precise control over the depth and spatial distribution of the injected solution. In this study, effects o",
+      "authors": "Adachi Yuki, Komatsu Syuuhei, Kimura Toru",
+      "journal": "Pharmaceutical research",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43193801/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Nucleolar stress generates ribosomal DNA-derived RNA-DNA hybrids that prime innate immunity.",
+      "abstract": "Self- and non-self-nucleic acids are recognized by the innate immune system. Although RNA-DNA hybrids generated through R-loop formation during transcriptional stress have been implicated in innate immune activation, their physiological significance remains incompletely understood. Here, we demonstrate that nucleolar stress caused by dysfunction of nucleolar proteins RRN3 and ribosomal proteins tr",
+      "authors": "Takashima Ken, Mtali Yohana Silas, Aktar Suraiya",
+      "journal": "Nature communications",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43193540/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Multivalent seasonal influenza vaccines containing zoonotic components: A possible approach for broader influenza protection and pandemic preparedness?",
+      "abstract": "The apparent extinction of the B/Yamagata lineage of influenza B viruses and its removal from seasonal influenza vaccines have created an opportunity to consider the inclusion of alternative influenza strains to broaden protection. This commentary explores the potential public health implications of incorporating zoonotic influenza strains, such as influenza A(H5N1), into seasonal influenza vaccin",
+      "authors": "Zhao Linlu, Marshall Caroline, Sinilait\u00e9 Angela",
+      "journal": "Canadian journal of public health = Revue canadienne de sante publique",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43190937/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Adjuvanted, jet-injected mRNA expands the mRNA vaccine toolbox.",
+      "abstract": "Lipid nanoparticles (LNPs) are essential components of licensed mRNA vaccines that boost both mRNA delivery and vaccine immunogenicity. However, the LNP platform is also associated with adverse proinflammatory responses as well as uncontrolled vaccine biodistribution. Jet injection of mRNA is an alternate delivery strategy, but it has demonstrated limited immunogenicity relative to LNP delivery. I",
+      "authors": "Provine Nicholas M",
+      "journal": "The Journal of clinical investigation",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43190469/",
+      "source": "PubMed"
+    },
+    {
       "title": "Nanomaterials as self-adjuvants: Advances, challenges, and future perspectives.",
       "abstract": "Adjuvants are essential components of modern vaccines, enhancing the magnitude, breadth, and durability of antigen-specific immune responses. The clinical success of lipid nanoparticles (LNPs) -based mRNA vaccines against COVID-19 has highlighted a broader class of nanomaterials that can function simultaneously as antigen carriers and intrinsic immunostimulatory agents, here referred to as nano-ba",
       "authors": "Wang Yaoqi, Zhang Yunjin, Chen Yuetong",
@@ -1080,6 +1125,15 @@
       "journal": "Acta pharmaceutica Sinica. B",
       "date": "2026-12-16",
       "link": "https://pubmed.ncbi.nlm.nih.gov/43189286/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Artificial intelligence in precision mRNA therapeutics: Towards genomic language models and multi-agent virtual humans.",
+      "abstract": "The success of COVID-19 vaccines has validated mRNA as a versatile therapeutic platform, whose expanding clinical spectrum covers immunotherapeutics for oncology (targeting oncogenes and tumour suppressor genes), autoimmunity, and infectious diseases, as well as non-immunotherapeutic applications. However, challenges in stability, delivery efficiency, and immunogenicity persist. This Review outlin",
+      "authors": "Tan Tingting, Diao Yizhu, Yu Xueyao",
+      "journal": "Acta pharmaceutica Sinica. B",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43189260/",
       "source": "PubMed"
     },
     {
@@ -1110,6 +1164,24 @@
       "source": "PubMed"
     },
     {
+      "title": "Molecular Trajectories of Infant Airway Immune Development and Allergic Disease Inception.",
+      "abstract": "Asthma and allergic diseases often begin in early childhood, but molecular events in the airway epithelium preceding disease onset remain poorly defined; thus, understanding when and how airway developmental trajectories diverge may suggest targeted preventive strategies. To characterize airway epithelial transcriptomic development during infancy, evaluate the influence of perinatal risk factors, ",
+      "authors": "Altman Matthew C, Cox Madison S, Hartert Tina",
+      "journal": "JAMA pediatrics",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43185208/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Hybrid Nanoparticulated mRNA Nasal Vaccine with Planar Nanostructures for Mucosal Cancer Vaccination.",
+      "abstract": "Messenger RNA (mRNA) therapeutics have emerged as promising cancer immunotherapies. Nevertheless, nasal delivery of mRNA remains challenging due to decreased nanoparticle stability and limited penetration through the nasal mucus layer. Here, we present a hybrid mRNA delivery system that integrates inorganic planar nanosheets exfoliated from layered double hydroxides (LDHs) with a lipid component. ",
+      "authors": "Jeong Hayoon, Kim Young A, Kim Hongjae",
+      "journal": "ACS nano",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43182791/",
+      "source": "PubMed"
+    },
+    {
       "title": "Development of a vaccination strategy to control H5N1 high pathogenicity avian influenza using heterologous neuraminidase-based vaccine strains and recombinant neuraminidase-based serological differentiation assays.",
       "abstract": "High pathogenicity avian influenza (HPAI) is a persistent threat to the poultry industry, causing high mortality and substantial economic impact. In addition to biosecurity, vaccination is an effective complementary tool for HPAI control in poultry, and monitoring virus circulation in vaccinated flocks is essential for effective disease control under vaccination. Serological differentiation of inf",
       "authors": "Nguyen Bao Linh, Isoda Norikazu, Dao Huyen Tran",
@@ -1134,78 +1206,6 @@
       "journal": "Vaccine",
       "date": "2026-12-16",
       "link": "https://pubmed.ncbi.nlm.nih.gov/43181230/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Twinning between national immunization technical advisory groups: an innovative approach to strengthening evidence-informed immunization policy in the Americas.",
-      "abstract": "National Immunization Technical Advisory Groups (NITAGs) play a key role in evidence-informed immunization policy. To strengthen their capacity, a regional twinning initiative was introduced in the Americas to promote peer-to-peer collaboration. A descriptive mixed-methods evaluation was conducted of the NITAG twinning initiative implemented through the Regional NITAG Network of the Americas (RNA)",
-      "authors": "Sanwogou N Jennifer, Evans-Gilbert Tracy, Lopez Greta Mu\u00f1oz",
-      "journal": "Vaccine: X",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43180509/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Current insights into lipid nanocarriers in the management of hematological cancers.",
-      "abstract": "Hematological cancers are becoming common, with cases rising day by day. Various drugs are available to treat, but their delivery to the target site is very challenging. The major setbacks of chemotherapeutic agents are low solubility, low therapeutic index, non-specific biodistribution, off-target toxicity, and the development of drug resistance after prolonged treatment. Lipid nanocarriers (LNCs",
-      "authors": "Sen Srijita, Dhabe Abhishek Vijay, Singh Ankit Kumar",
-      "journal": "Critical reviews in oncology/hematology",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43180029/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Sympathetic alterations characterized by decreased expression of tyrosine hydroxylase and adrenergic receptors associated with chronic inflammation in feline ureteral obstruction.",
-      "abstract": "Feline ureteral obstruction is a prevalent cause of acute and chronic kidney injury. Medical management using \u03b11-adrenergic receptor (ADRA1) antagonists has been proposed for calculus expulsion; however, their localization and sympathetic innervation mechanisms in feline ureters remain poorly understood. Here, we characterized the histopathological changes and the sympathetic nervous system profil",
-      "authors": "Oe Sao, Namba Takashi, Otani Yuki",
-      "journal": "Veterinary journal (London, England : 1997)",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43180010/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Synthetic biology-enabled plant molecular farming for vaccines and monoclonal antibodies.",
-      "abstract": "Plant Molecular Farming (PMF) employs plants as bioreactors for the production of recombinant vaccines and monoclonal antibodies, offering cost-effectiveness, rapid scalability and inherent biosafety. In recent years, the systematic application of synthetic biology has substantially advanced the technological landscape of PMF. Specifically, CRISPR/Cas-mediated multiplex knockout of glycosyltransfe",
-      "authors": "Du Zhenhua, Zhang Tangjie, Wu Junlin",
-      "journal": "Frontiers in plant science",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43178987/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Computational design and molecular dynamics validation of an R8 cell-penetrating multi-epitope mRNA vaccine targeting pancreatic cancer: an integrated immunoinformatics and immune simulation approach.",
-      "abstract": "Pancreatic cancer remains one of the most lethal malignancies worldwide due to aggressive tumor progression, delayed diagnosis, extensive metastasis, and resistance to conventional chemotherapy. Messenger RNA (mRNA) vaccines have emerged as promising therapeutic platforms capable of inducing potent antigen-specific immune responses; however, limited intracellular delivery and inefficient antigen p",
-      "authors": "Kassab Mohammed",
-      "journal": "In silico pharmacology",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43178352/",
-      "source": "PubMed"
-    },
-    {
-      "title": "The reemergence and evolution of Chikungunya virus.",
-      "abstract": "Chikungunya virus (CHIKV) has re-emerged as a major global health threat, with >500,000 cases reported in 2025 and continued transmission across multiple countries in early 2026. In addition to acute febrile illness, infection frequently causes chronic, debilitating arthralgia that can persist for years. Despite its growing burden, an integrated framework unifying viral adaptive evolution, the eco",
-      "authors": "Zhang Jingsong, Sha Kun, Ye Xiaofei",
-      "journal": "iMetaOmics",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43178313/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Computational design and multi-parameter optimization for multi-epitope vaccine design targeting G, F, and M2-1 proteins of human metapneumovirus: an integrated immunoinformatics approach.",
-      "abstract": "Human metapneumovirus (HmPV) is an RNA virus that causes mild respiratory infections to severe bronchiolitis and pneumonia in both children and adults. The lack of vaccines and limited treatment options contribute to high hospitalization rates, and in severe case, patient morality. This integrative immunoinformatics and reverse vaccinology aimed at the development of this new multi-epitope subunit",
-      "authors": "Mashrur Md Nafij, Mardiya Radiya Tum, Sheefa Maria Akhter",
-      "journal": "In silico pharmacology",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43178119/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Establishment and Characterization of a Continuous Porcine Kidney Cell for African Swine Fever Virus (ASFV) Research.",
-      "abstract": "African swine fever virus (ASFV) causes severe hemorrhagic fever in swine; however, in vitro research relies heavily on primary porcine alveolar macrophages, which exhibit substantial donor variability and poor cultural durability. In this study, we generated and characterized pKC-F9, a continuous porcine kidney cell, to serve as a host substrate for ASFV research. The pKC-F9 clone was isolated th",
-      "authors": "Chorpunkul Apidsada, Suksawat Nattachai, Srisutthisamphan Kanjana",
-      "journal": "Biology",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43177448/",
       "source": "PubMed"
     },
     {
@@ -1236,6 +1236,114 @@
       "source": "arXiv"
     },
     {
+      "title": "Salidroside Attenuates PANoptosis in Diabetic Wound Through Suppression of Glycolysis Reprogramming via SIRT1/HIF-1\u03b1 Signaling.",
+      "abstract": "Diabetic wound (DW) is characterized by persistent inflammation and impaired tissue regeneration, with aberrant metabolic reprogramming and programmed cell death among the key contributors to delayed healing. Salidroside (Sal) from Rhodiola rosea is cytoprotective; its mechanism in DW remains unclear. In vitro, fibroblasts exposed to high glucose (HG) were employed to evaluate the cytoprotective e",
+      "authors": "Huang Huilin, Zhang Kang, Su QiuLin",
+      "journal": "Journal of diabetes research",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196413/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Hypoxia promotes renal interstitial fibrosis by activating the HIF-1\u03b1-SOX9 signaling pathway.",
+      "abstract": "Renal interstitial fibrosis (RIF) represents the most common pathological hallmark of various renal diseases progressing to chronic kidney disease (CKD), with hypoxia serving as a critical microenvironmental trigger in this process. Hypoxia-inducible factor-1\u03b1 (HIF-1\u03b1) is a major regulator of cellular adaptation to low oxygen, yet its precise role in RIF remains incompletely defined. In this study",
+      "authors": "Mao Haixia, Kang Ting, Liu Yiqin",
+      "journal": "Renal failure",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196364/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Screening the human ubiquitin system identifies USP4 as a regulator of chromosome stability and cellular transformation in colonic epithelial cells.",
+      "abstract": "Chromosome stability (CS) is critical for maintaining genome integrity and preventing tumorigenesis, yet the full spectrum of genes regulating CS remains incompletely defined. Here, we systematically investigated the contribution of ubiquitination and deubiquitination regulators to CS using an siRNA-based screen targeting 675 ubiquitination and deubiquitination genes in three karyotypically stable",
+      "authors": "Chen Helen, Rutherford Kailee A, Trump Ezri C",
+      "journal": "The FEBS journal",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196268/",
+      "source": "PubMed"
+    },
+    {
+      "title": "ENPP1 Suppresses cGAMP-STING-Dependent CD8",
+      "abstract": "Triple-negative breast cancer (TNBC) exhibits heterogeneous responses to immune checkpoint blockade. Ectonucleotide pyrophosphatase/phosphodiesterase 1 (ENPP1) hydrolyzes extracellular cGAMP, but its relationship with tumor immune status and anti-PD-1 efficacy in TNBC requires further characterization. We investigated the clinical associations and functional consequences of ENPP1-mediated immune r",
+      "authors": "Sun Xinlong, Zhang Yang, Xu Han",
+      "journal": "BioFactors (Oxford, England)",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196245/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Machine Learning-Enabled Polymer Discovery for Enhanced Pulmonary siRNA Delivery.",
+      "abstract": "Nucleic acid therapeutics are poised to revolutionize the clinical treatment of diseases once considered undruggable. Although these therapeutic approaches hold significant promise, delivering the nucleic acid cargo remains challenging due to susceptibility to nuclease degradation. Among all carrier systems, polymers stand out for their high tunability and cost-effectiveness. However, their flexib",
+      "authors": "Sieber-Sch\u00e4fer Felix, Jiang Min, Kromer Adrian",
+      "journal": "Advanced functional materials",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43196121/",
+      "source": "PubMed"
+    },
+    {
+      "title": "FARSB is associated with glycolysis-related readouts and an immune-quiet-like transcriptional state in gastric cancer.",
+      "abstract": "Altered tumor metabolism and immune remodeling are closely linked in gastric cancer, but the tumor-intrinsic factors underlying glycolysis-enriched, immune-attenuated states remain unclear. Aminoacyl-tRNA synthetases (AARSs) have emerging roles in cancer beyond translation. We investigated whether FARSB is associated with this metabolic-immune configuration and examined its effects on tumor-cell p",
+      "authors": "Wu Xuhui, Zhao Zhipeng, Xue Tingxuan",
+      "journal": "Frontiers in cell and developmental biology",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195542/",
+      "source": "PubMed"
+    },
+    {
+      "title": "CD8",
+      "abstract": "The IFN-\u03b3-JAK/STAT1-IRF1 pathway is established in cancer, but how soluble signals from activated CD8 MCF-7 and MDA-MB-231 cells were co-cultured with activated human CD8 CD8 These findings extend the established IFN-\u03b3/JAK/STAT1- IRF1 pathway to a contact-independent breast cancer cell-CD8",
+      "authors": "Alfahdawi Ahmed J, Abdullah Sarmad S, Al-Humairi Rasha M A",
+      "journal": "Frontiers in cell and developmental biology",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43195055/",
+      "source": "PubMed"
+    },
+    {
+      "title": "MTCH2 knockdown enhances sensitivity to platinum-based chemotherapy and ferroptosis-related processes through deactivation of the NRF2/SLC7A11 axis and downregulation of GPX4 in gastric cancer cells.",
+      "abstract": "Mitochondrial carrier homolog 2 (MTCH2) is involved in mitochondrial function, lipid metabolism, and cellular stress responses, but its role in regulating ferroptosis and chemotherapy sensitivity in GC remains unclear. This study aimed to investigate the effect of MTCH2 on platinum-based chemotherapy sensitivity and the underlying mechanism in gastric cancer (GC) cells. MTCH2 small interfering RNA",
+      "authors": "Gan Xinli, Ma Ning, Gan Qinhu",
+      "journal": "Frontiers in oncology",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43194909/",
+      "source": "PubMed"
+    },
+    {
+      "title": "A small-molecule Bcl-3 inhibitor induces cell-cycle alterations and apoptosis in triple-negative breast cancer cells.",
+      "abstract": "Triple-negative breast cancer (TNBC) is an aggressive breast cancer subtype associated with high recurrence rates and limited targeted therapeutic options. The proto-oncogene B-cell lymphoma 3 (Bcl-3), an atypical member of the I\u03baB protein family and a transcriptional regulator of NF-\u03baB signaling, has been implicated in the development and progression of several malignancies, including breast canc",
+      "authors": "Daams Ren\u00e9e, Saghir Hani, Briem Oscar",
+      "journal": "Hereditas",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43194240/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Docosahexaenoic acid suppresses ferroptosis in the type 2 diabetic myocardium by activating the NRF2/SLC7A11/GPX4 pathway.",
+      "abstract": "Diabetes increases the risk of myocardial injury. Ferroptosis, an iron-dependent, lipid peroxidation-driven cell death, contributes to diabetic myocardial injury. Although docosahexaenoic acid (DHA) reduces cardiovascular events in type 2 diabetes (T2DM), whether it alleviates myocardial injury via suppressing ferroptosis remains unclear. This study aimed to determine whether DHA suppresses ferrop",
+      "authors": "Yin Jiuyang, Han Xuechao, Wang Xinyi",
+      "journal": "The Journal of nutritional biochemistry",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43192870/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Targeting PDK4 alleviates sepsis-induced liver injury by suppressing the H3K18 lactylation-ELOVL5-ferroptosis axis.",
+      "abstract": "Pyruvate dehydrogenase kinase 4 (PDK4) exacerbates sepsis-induced organ damage through promoting the accumulation of lactate, but its role in regulating the pathogenesis of sepsis-induced liver injury (SILI) is still unknown. This study aimed to evaluate the effects of PDK4 on liver damage, lactate metabolism, and ferroptosis in SILI as well as its potential mechanism. Bioinformatic analysis of th",
+      "authors": "Chen Dan, Liu Yunhao, Zheng Cheng",
+      "journal": "Tissue & cell",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43192481/",
+      "source": "PubMed"
+    },
+    {
+      "title": "Etoposide-induced cellular senescence promotes odontoblast-like differentiation of human dental pulp cells via the p53-PAI-1 axis.",
+      "abstract": "Aging is associated with the progressive mineralization of the dentin-pulp complex, including pulp stone formation and pulp chamber narrowing; however, the underlying molecular mechanisms remain unclear. This study aimed to determine whether cellular senescence promotes odontoblast-like differentiation of human dental pulp cells (HDPCs) using an etoposide-induced senescence model and examine the i",
+      "authors": "Toraya Kei, Itoyama Tomohiro, Yoshida Shinichiro",
+      "journal": "Journal of oral biosciences",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43192355/",
+      "source": "PubMed"
+    },
+    {
       "title": "Radio-resistance of glioblastoma (LN229) cells to alpha particles radiation is mediated through gap junctional intercellular communication.",
       "abstract": "Targeted alpha therapy and charged particle are emerging modalities of cancer radiotherapy. However, radiobiological understanding of high LET radiation especially in the context of cancer radiotherapy is poorly understood. Human cancer cells of different origin (A549: lung, MCF7 and MDA-MB-231: breast, LN229: glioblastoma and A431: skin) were irradiated with alpha-particle irradiation using indig",
       "authors": "Vasumathy R, Pandey Badri Narain",
@@ -1263,102 +1371,21 @@
       "source": "PubMed"
     },
     {
+      "title": "[Indole-3-acetic acid alleviates atopic dermatitis by activating aryl hydrocarbon receptor to inhibit the keratinocyte IL-8 inflammatory].",
+      "abstract": "Objective To characterize tryptophan metabolism profile on the skin surface of patients with atopic dermatitis (AD), identify potential key metabolites, and investigate their protective role and underlying mechanism in AD skin inflammation. Methods Skin swab samples were collected from AD patients and age- and sex-matched healthy controls for targeted tryptophan metabolomics analysis. Orthogonal p",
+      "authors": "Gao Yuwen, Zhang Shan, Yao Xu",
+      "journal": "Xi bao yu fen zi mian yi xue za zhi = Chinese journal of cellular and molecular immunology",
+      "date": "2026-12-16",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43190558/",
+      "source": "PubMed"
+    },
+    {
       "title": "Cuproptosis enhances the POLQ/BRCA1-mediated synthetic lethality to overcome acquired resistance to osimertinib in lung cancer.",
       "abstract": "Acquired resistance to osimertinib remains a major obstacle in EGFR-mutant NSCLC. Synthetic lethality targeting the POLQ/BRCAl axis has emerged as a promising strategy to exploit DNA repair vulnerabilities in cancer, while cuproptosis-a recently identified copper-dependent cell death pathway-offers a distinct therapeutic avenue separate from conventional apoptosis. However, the relationship betwee",
       "authors": "Li Junnan, Lei Mingdian, Li Yuxuan",
       "journal": "Nanoscale",
       "date": "2026-12-16",
       "link": "https://pubmed.ncbi.nlm.nih.gov/43190313/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Will the Revolution Be Cyclized?: Using Macrocyclic Peptides to Deliver Oligonucleotides Extrahepaticaly.",
-      "abstract": "Oligonucleotide therapeutics have achieved reliable hepatic delivery, but extrahepatic delivery to muscle, CNS, and other targets has largely depended on bulky antibody-oligonucleotide conjugates targeting the transferrin receptor 1 (TfR1). A recent Ionis/Bicycle Therapeutics report instead conjugates ASO and siRNA payloads to an optimized macrocyclic peptide (BCY17901) that binds TfR1 with high a",
-      "authors": "Huber Avery K, Bowers Albert A",
-      "journal": "ACS medicinal chemistry letters",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43189952/",
-      "source": "PubMed"
-    },
-    {
-      "title": "2',3'-cyclic-nucleotide 3'-phosphodiesterase as a prenylation dependent regulator of neuroinflammation in mevalonate kinase deficiency.",
-      "abstract": "Mevalonate kinase deficiency (MKD) is a rare autoinflammatory disorder caused by impaired isoprenoid biosynthesis and defective protein prenylation leading to dysregulated innate immune responses. Neurological involvement represents a major determinant of disease severity, but the molecular mechanisms linking metabolic dysregulation to microglia activation and neuroinflammation remain poorly defin",
-      "authors": "Ranieri Roberta, Marcuzzi Annalisa, Penna Serena",
-      "journal": "Frontiers in immunology",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43189281/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Blocking endo-lysosomal Two-Pore Channel 2 suppresses BRAF",
-      "abstract": "Cutaneous melanoma represents a major clinical challenge due to low survival at advanced stages. Approximately 40-50% of cases harbor BRAF TPC2 expression was evaluated in patient biopsies with distinct clinical stages. To examine a specific genetic context, we analyzed paired BRAF TPC2 expression correlates positively with melanoma aggressiveness; its inhibition significantly reduces cell viabili",
-      "authors": "Quadri Marika, Meucci Martina, Campanini Letizia",
-      "journal": "Journal of experimental & clinical cancer research : CR",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43188303/",
-      "source": "PubMed"
-    },
-    {
-      "title": "GRP75 Modulates Inflammatory Responses in LPS-stimulated BV2 Microglia and is Associated with AKT-mTOR-CHOP-related Signaling after Traumatic Brain Injury.",
-      "abstract": "Neuroinflammation is an important secondary injury process after traumatic brain injury (TBI), in which microglial activation contributes to the evolving inflammatory response. Glucose-regulated protein 75 (GRP75), a mitochondrial chaperone involved in cellular stress adaptation, has been implicated in inflammatory regulation; however, its expression pattern and potential association with inflamma",
-      "authors": "Ma Xingyuan, Ding Xiao, Zheng Maohua",
-      "journal": "Inflammation",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43187815/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Promotion of EMT and Reprogramming Glycolysis by GJB3 in Osimertinib-Resistant Lung Adenocarcinoma through EGFR Canonical and Noncanonical Signaling Pathways.",
-      "abstract": "Patients diagnosed with LUAD harbouring EGFR mutations often face challenges in the efficacy of targeted therapies such as osimertinib, primarily due to emergence of acquired resistance. This study seeks to elucidate the role of GJB3 in LUAD and its potential involvement in mediating resistance to EGFR-TKIs. We employed a comprehensive array of transcriptomic and bioinformatics analyses, along wit",
-      "authors": "Jiang Peng, Zhu Jingjuan, Yang Fangfang",
-      "journal": "European journal of pharmacology",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43186908/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Self-activating ROS-amplifying nanoassemblies for endosomal escape and efficient gene delivery.",
-      "abstract": "Endosomal entrapment is the critical bottleneck in non-viral gene delivery, as the majority of internalized nucleic acids are degraded in lysosomes before reaching the cytosol. While reactive oxygen species (ROS)-mediated endosomal disruption offers a potential solution, current strategies rely on external light-a major barrier to systemic or deep-tissue administration. To address this, we enginee",
-      "authors": "Song Huijuan, Ma Feifei, Xie Siyu",
-      "journal": "Journal of controlled release : official journal of the Controlled Release Society",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43186857/",
-      "source": "PubMed"
-    },
-    {
-      "title": "RNA-binding protein HuR exacerbates neuroinflammation by stabilizing S100B mRNA in reactive astrocytes.",
-      "abstract": "Neuroinflammation is a common pathological driver of central nervous system (CNS) disorders. Reactive astrocytes are key regulators of neuroinflammation, and S100B is a critical pro-inflammatory mediator. However, the post-transcriptional mechanisms underlying S100B upregulation remain unclear. HuR is an RNA-binding protein that stabilizes target mRNAs, however, whether it regulates S100B in react",
-      "authors": "Lu Qihang, Ji Meng, Qin Kun",
-      "journal": "Journal of neuroimmunology",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43186579/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Prognostic heterogeneity of proliferative cell states and LDHA-associated phenotypes in lung adenocarcinoma.",
-      "abstract": "Proliferating cells in lung adenocarcinoma (LUAD) include both malignant and nonmalignant populations. Their relationship with patient survival may depend on the identity of the cells, rather than on proliferation alone. We investigated lineage-specific differences in these populations and examined their associations with LDHA expression and immune features. We integrated two single-cell datasets ",
-      "authors": "Li Wei, Xu Yijun",
-      "journal": "Computational biology and chemistry",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43186516/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Engineered macrophage exosome-modified lipid nanoparticles enable co-delivery of YTHDF2 siRNA and IFN-\u03b3 mRNA for glioblastoma immunotherapy.",
-      "abstract": "Glioblastoma (GBM) is characterized by high invasiveness and profound immunosuppression, and its treatment is constrained by both the blood-brain barrier (BBB) and the immunosuppressive tumor microenvironment. Efficient delivery of nucleic acid therapeutics to brain tumors while simultaneously relieving immunosuppression and activating antitumor immunity remains a major challenge. Here, we develop",
-      "authors": "Wang Cuicui, Sun Zhihong, Liu Jie",
-      "journal": "Biomaterials",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43186460/",
-      "source": "PubMed"
-    },
-    {
-      "title": "Alkali-Extracted Arabinoxylan from Sugar Cane Leaves Attenuates Diabetic Cardiomyopathy by Inhibiting the NF-\u03baB/NLRP3 Inflammasome Pathway in Rats.",
-      "abstract": "Chronic inflammation contributes to diabetic cardiomyopathy (DCM), triggering progressive myocardial damage and fibrosis. Although sugar cane leaf polysaccharides (SCLP) possess multiple bioactivities, their therapeutic potential and structural features in DCM remain uncharacterized. Here, oral SCLP and its major fraction SLP-2 reduced blood glucose, mitigated myocardial hypertrophy and collagen d",
-      "authors": "Lu Jinhua, Zhao Longyan, Yang Zhenzhen",
-      "journal": "Journal of agricultural and food chemistry",
-      "date": "2026-12-16",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/43185921/",
       "source": "PubMed"
     },
     {
@@ -1435,12 +1462,12 @@
     }
   ],
   "categories": {
-    "mRNA Therapeutics": 34,
-    "RNAi & Gene Silencing": 20,
-    "Long Non-Coding RNA": 12,
-    "RNA Delivery": 4,
-    "RNA Vaccines": 2,
+    "mRNA Therapeutics": 36,
+    "RNAi & Gene Silencing": 22,
+    "Long Non-Coding RNA": 11,
+    "RNA Delivery": 3,
+    "RNA Vaccines": 1,
     "Clinical & Regulatory": 2,
-    "General RNA Research": 85
+    "General RNA Research": 87
   }
 }
